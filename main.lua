@@ -144,7 +144,7 @@ Hooks:Add("LocalizationManagerPostInit","parametrise_modifiers", function(loc)
 		["menu_cs_modifier_taser_overcharge_total"] = "(Total: +$speed;%)",
 		["menu_cs_modifier_medic_heal_total"] = "(Total: +$inc;%)",
 		["menu_cs_modifier_civilian_pager"] = "Killing civilians activates their pagers",
-        ["menu_cs_modifier_more_tazers"] = "$inc; additional medics are allowed into the level"
+		["menu_cs_modifier_more_tazers"] = "$inc; additional tasers are allowed into the level"
 	})
 end)
 
