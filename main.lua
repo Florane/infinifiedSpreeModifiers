@@ -79,7 +79,7 @@ tweak_data.crime_spree.repeating_modifiers["loud"] = {
 	},
     {
         id = "tazer_rpt_",
-        icon = "crime_spree_more_medics",
+        icon = "crime_spree_more_tazers",
         class = "ModifierMoreTazers",
         data = {
             inc = {1,"add"}
