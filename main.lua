@@ -140,7 +140,7 @@ Hooks:Add("LocalizationManagerPostInit","parametrise_modifiers", function(loc)
 		["menu_cs_modifier_dozers"] = "$inc; additional Bulldozers are allowed into the level",
 		["menu_cs_modifier_medics_total"] = "(Total: +$inc; medics)",
 		["menu_cs_modifier_dozers_total"] = "(Total: +$inc; Bulldozers)",
-		["menu_cs_modifier_medic_rage_total"] = "(Total: +$inc;%)",
+		["menu_cs_modifier_medic_rage_total"] = "(Total: +$damage;%)",
 		["menu_cs_modifier_taser_overcharge_total"] = "(Total: +$speed;%)",
 		["menu_cs_modifier_medic_heal_total"] = "(Total: +$inc;%)",
 		["menu_cs_modifier_civilian_pager"] = "Killing civilians activates their pagers",
