@@ -3,7 +3,7 @@ blt.vm.dofile(ModPath .. "modifiers/modifiercivilianpager.lua")
 --always assume repeating modifiers
 local __modifiers_to_select = CrimeSpreeManager.modifiers_to_select
 function CrimeSpreeManager:modifiers_to_select(table_name,_,...)
-    return __modifiers_to_select(self,table_name,true,...)
+	return __modifiers_to_select(self,table_name,true,...)
 end
 
 table.insert(tweak_data.crime_spree.modifiers.stealth,{
@@ -77,14 +77,14 @@ tweak_data.crime_spree.repeating_modifiers["loud"] = {
 			damage = {10,"add"}
 		}
 	},
-    {
-        id = "tazer_rpt_",
-        icon = "crime_spree_more_tazers",
-        class = "ModifierMoreTazers",
-        data = {
-            inc = {1,"add"}
-        }
-    }
+	{
+		id = "tazer_rpt_",
+		icon = "crime_spree_more_tazers",
+		class = "ModifierMoreTazers",
+		data = {
+			inc = {1,"add"}
+		}
+	}
 }
 tweak_data.crime_spree.repeating_modifiers["stealth"] = {
 	{
