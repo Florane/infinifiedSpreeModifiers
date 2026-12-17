@@ -42,18 +42,22 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 				id = "medic_heal_rpt_",
 				icon = "crime_spree_medic_speed",
 				class = "ModifierHealSpeed",
+				total_desc = "menu_cs_modifier_medic_heal_total",
 				prerequisite = "medic_heal_2",
 				data = {speed = {5,"add"}}},
 			{
 				id = "taser_overcharge_rpt_",
 				icon = "crime_spree_taser_overcharge",
 				class = "ModifierTaserOvercharge",
+				total_desc = "menu_cs_modifier_taser_overcharge_total",
 				prerequisite = "taser_overcharge",
 				data = {speed = {10,"add"}}},
 			{
 				id = "medic_rpt_",
 				icon = "crime_spree_more_medics",
 				class = "ModifierMoreMedics",
+				desc = "menu_cs_modifier_medics_one",
+				total_desc = "menu_cs_modifier_medics_total",
 				prerequisite = "medic_2",
 				data = {inc = {1,"add"}}},
 			{
@@ -66,6 +70,8 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 				id = "dozer_rpt_",
 				icon = "crime_spree_more_dozers",
 				class = "ModifierMoreDozers",
+				desc = "menu_cs_modifier_dozers_one",
+				total_desc = "menu_cs_modifier_dozers_total",
 				prerequisite = "dozer_2",
 				data = {inc = {1,"add"}}},
 			{
@@ -78,6 +84,7 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 				id = "medic_rage_rpt_",
 				icon = "crime_spree_medic_rage",
 				class = "ModifierMedicRage",
+				total_desc = "menu_cs_modifier_medic_rage_total",
 				prerequisite = "medic_rage",
 				data = {damage = {10,"add"}}},
 			{
@@ -89,10 +96,15 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 				id = "cloaker_tear_gas_rpt_",
 				icon = "crime_spree_cloaker_tear_gas",
 				class = "ModifierCloakerTearGas",
+				desc = "menu_cs_modifier_cloaker_tear_gas_double",
+				total_desc = "menu_cs_modifier_cloaker_tear_gas_double_total",
 				prerequisite = "cloaker_tear_gas",
 				data = {
 					damage = {30,"add"},
-					duration = {2,"add"}}},
+					duration = {2,"add"},
+					damage_track = {100,"add"},
+					duration_track = {20,"add"}
+				}},
 		},
 		stealth = {
 			{
