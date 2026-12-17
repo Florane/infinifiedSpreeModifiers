@@ -6,8 +6,10 @@
 	"version" : "1.1.1",
 	"color" : "0.937 0.749 0.015",
 	"hooks" : [
-		{ "hook_id" : "lib/managers/crimespreemanager", "script_path" : "main.lua"},
-		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "main.lua"},
+		{ "hook_id" : "lib/managers/crimespreemanager", "script_path" : "crimespreemanager.lua"},
+		{ "hook_id" : "lib/managers/crimespreemanager", "script_path" : "localization.lua"},
+		{ "hook_id" : "lib/managers/crimespreemanager", "script_path" : "tweakdata.lua"},
+		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "modifiersmanager.lua"},
 		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "modifiers/modifiercivilianpager.lua"},
 		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "modifiers/modifiermoretazers.lua"},
 		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "modifiers/modifiercloakerimmunity.lua"},
