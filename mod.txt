@@ -8,7 +8,7 @@
 	"hooks" : [
 		{ "hook_id" : "lib/managers/crimespreemanager", "script_path" : "crimespreemanager.lua"},
 		{ "hook_id" : "lib/managers/crimespreemanager", "script_path" : "localization.lua"},
-		{ "hook_id" : "lib/managers/crimespreemanager", "script_path" : "tweakdata.lua"},
+		{ "hook_id" : "lib/tweak_data/crimespreetweakdata", "script_path" : "tweakdata.lua"},
 		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "modifiersmanager.lua"},
 		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "modifiers/modifiercivilianpager.lua"},
 		{ "hook_id" : "lib/managers/modifiersmanager", "script_path" : "modifiers/modifiermoretazers.lua"},

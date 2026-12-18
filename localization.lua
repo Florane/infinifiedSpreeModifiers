@@ -11,7 +11,7 @@ Hooks:OverrideFunction(CrimeSpreeManager,"make_modifier_description",function(se
 	for key, dat in pairs(modifier.data) do params[key] = dat[1] end
 	local desc = managers.localization:text(modifier.desc or modifier_class.desc_id, params)
 
-	if with_total and (not modifier_class.total_localization or not modifier.total_desc) then
+	if with_total and (modifier_class.total_localization or modifier.total_desc) then
 		local data = managers.crime_spree:get_modifier_stack_data(modifier_class._type)
 		local params = {}
 
@@ -36,7 +36,8 @@ Hooks:Add("LocalizationManagerPostInit","parametrise_modifiers", function(loc)
 		["menu_cs_modifier_dozers_total"] = "(Total: +$inc; Bulldozers)",
 		["menu_cs_modifier_medic_rage_total"] = "(Total: +$damage;%)",
 		["menu_cs_modifier_taser_overcharge_total"] = "(Total: +$speed;%)",
-		["menu_cs_modifier_medic_heal_total"] = "(Total: +$inc;%)",
+		["menu_cs_modifier_medic_heal_total"] = "(Total: +$speed;%)",
+		["menu_cs_modifier_medic_adrenaline_total"] = "(Total: +$damage;%)",
 		["menu_cs_modifier_civilian_pager"] = "Killing civilians activates their pagers",
 		["menu_cs_modifier_more_tazers"] = "One additional taser is allowed into the level",
 		["menu_cs_modifier_cloaker_immunity"] = "Cloakers are immune to poison damage",
