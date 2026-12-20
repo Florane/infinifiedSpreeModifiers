@@ -22,6 +22,9 @@ Hooks:OverrideFunction(CrimeSpreeManager,"make_modifier_description",function(se
 		end
 
 		params.value = params.value or params[modifier_class.default_value]
+		if modifier.stacking then
+			if modifier.stacking == "hyper" then params.value = math.ceil((1-1/(1+(data[modifier_class.default_value]/(100-data["base"]))))*10000)/100 end
+		end
 		desc = desc .. " " .. managers.localization:text(modifier.total_desc or modifier_class.total_localization, params)
 	end
 
@@ -43,6 +46,8 @@ Hooks:Add("LocalizationManagerPostInit","parametrise_modifiers", function(loc)
 		["menu_cs_modifier_cloaker_immunity"] = "Cloakers are immune to poison damage",
 		["menu_cs_modifier_cloaker_tear_gas_double"] = "Tear gas grenades dropped by cloakers deal $damage_track;% more damage and last $duration_track;% longer",
 		["menu_cs_modifier_cloaker_tear_gas_double_total"] = "(Total: +$damage_track;% damage, +$duration_track;% duration)",
+		["menu_cs_modifier_cloaker_dodge"] = "Cloakers have a $chance;% chance to dodge bullets",
+		["menu_cs_modifier_cloaker_dodge_total"] = "(Total: $value;%)",
 	})
 end)
 

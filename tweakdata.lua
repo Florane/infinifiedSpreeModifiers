@@ -36,84 +36,91 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 		data = {}
 	})
 
-	self.repeating_modifiers = {
-		loud = {
-			{
-				id = "medic_heal_rpt_",
-				icon = "crime_spree_medic_speed",
-				class = "ModifierHealSpeed",
-				total_desc = "menu_cs_modifier_medic_heal_total",
-				prerequisite = "medic_heal_2",
-				data = {speed = {5,"add"}}},
-			{
-				id = "taser_overcharge_rpt_",
-				icon = "crime_spree_taser_overcharge",
-				class = "ModifierTaserOvercharge",
-				total_desc = "menu_cs_modifier_taser_overcharge_total",
-				prerequisite = "taser_overcharge",
-				data = {speed = {10,"add"}}},
-			{
-				id = "medic_rpt_",
-				icon = "crime_spree_more_medics",
-				class = "ModifierMoreMedics",
-				desc = "menu_cs_modifier_medics_one",
-				total_desc = "menu_cs_modifier_medics_total",
-				prerequisite = "medic_2",
-				data = {inc = {1,"add"}}},
-			{
-				id = "dozer_rage_rpt_",
-				icon = "crime_spree_dozer_rage",
-				class = "ModifierDozerRage",
-				prerequisite = "dozer_rage",
-				data = {damage = {10,"add"}}},
-			{
-				id = "dozer_rpt_",
-				icon = "crime_spree_more_dozers",
-				class = "ModifierMoreDozers",
-				desc = "menu_cs_modifier_dozers_one",
-				total_desc = "menu_cs_modifier_dozers_total",
-				prerequisite = "dozer_2",
-				data = {inc = {1,"add"}}},
-			{
-				id = "medic_adrenaline_rpt_",
-				icon = "crime_spree_medic_adrenaline",
-				class = "ModifierMedicAdrenaline",
-				prerequisite = "medic_adrenaline",
-				data = {damage = {5,"add"}}},
-			{
-				id = "medic_rage_rpt_",
-				icon = "crime_spree_medic_rage",
-				class = "ModifierMedicRage",
-				total_desc = "menu_cs_modifier_medic_rage_total",
-				prerequisite = "medic_rage",
-				data = {damage = {10,"add"}}},
-			{
-				id = "tazer_rpt_",
-				icon = "crime_spree_more_tazers",
-				class = "ModifierMoreTazers",
-				data = {inc = {1,"add"}}},
-			{
-				id = "cloaker_tear_gas_rpt_",
-				icon = "crime_spree_cloaker_tear_gas",
-				class = "ModifierCloakerTearGas",
-				desc = "menu_cs_modifier_cloaker_tear_gas_double",
-				total_desc = "menu_cs_modifier_cloaker_tear_gas_double_total",
-				prerequisite = "cloaker_tear_gas",
-				data = {
-					damage = {30,"add"},
-					duration = {2,"add"},
-					damage_track = {100,"add"},
-					duration_track = {20,"add"}
-				}},
-		},
-		stealth = {
-			{
-				id = "conceal_rpt_",
-				icon = "crime_spree_concealment",
-				class = "ModifierLessConcealment",
-				prerequisite = "conceal_2",
-				data = {conceal = {1,"add"}}},
-		}
+	self.repeating_modifiers.loud = {
+		{
+			id = "medic_heal_rpt_",
+			icon = "crime_spree_medic_speed",
+			class = "ModifierHealSpeed",
+			total_desc = "menu_cs_modifier_medic_heal_total",
+			prerequisite = "medic_heal_2",
+			data = {speed = {5,"add"}}},
+		{
+			id = "taser_overcharge_rpt_",
+			icon = "crime_spree_taser_overcharge",
+			class = "ModifierTaserOvercharge",
+			total_desc = "menu_cs_modifier_taser_overcharge_total",
+			prerequisite = "taser_overcharge",
+			data = {speed = {10,"add"}}},
+		{
+			id = "medic_rpt_",
+			icon = "crime_spree_more_medics",
+			class = "ModifierMoreMedics",
+			desc = "menu_cs_modifier_medics_one",
+			total_desc = "menu_cs_modifier_medics_total",
+			prerequisite = "medic_2",
+			data = {inc = {1,"add"}}},
+		{
+			id = "dozer_rage_rpt_",
+			icon = "crime_spree_dozer_rage",
+			class = "ModifierDozerRage",
+			prerequisite = "dozer_rage",
+			data = {damage = {10,"add"}}},
+		{
+			id = "dozer_rpt_",
+			icon = "crime_spree_more_dozers",
+			class = "ModifierMoreDozers",
+			desc = "menu_cs_modifier_dozers_one",
+			total_desc = "menu_cs_modifier_dozers_total",
+			prerequisite = "dozer_2",
+			data = {inc = {1,"add"}}},
+		{
+			id = "medic_adrenaline_rpt_",
+			icon = "crime_spree_medic_adrenaline",
+			class = "ModifierMedicAdrenaline",
+			prerequisite = "medic_adrenaline",
+			data = {damage = {5,"add"}}},
+		{
+			id = "medic_rage_rpt_",
+			icon = "crime_spree_medic_rage",
+			class = "ModifierMedicRage",
+			total_desc = "menu_cs_modifier_medic_rage_total",
+			prerequisite = "medic_rage",
+			data = {damage = {10,"add"}}},
+		{
+			id = "tazer_rpt_",
+			icon = "crime_spree_more_tazers",
+			class = "ModifierMoreTazers",
+			data = {inc = {1,"add"}}},
+		{
+			id = "cloaker_tear_gas_rpt_",
+			icon = "crime_spree_cloaker_tear_gas",
+			class = "ModifierCloakerTearGas",
+			desc = "menu_cs_modifier_cloaker_tear_gas_double",
+			total_desc = "menu_cs_modifier_cloaker_tear_gas_double_total",
+			prerequisite = "cloaker_tear_gas",
+			data = {
+				damage = {30,"add"},
+				duration = {2,"add"},
+				damage_track = {100,"add"},
+				duration_track = {20,"add"}
+			}},
+		{
+			id = "cloaker_dodge",
+			icon = "crime_spree_cloaker_dodge",
+			class = "ModifierCloakerDodge",
+			stacking = "hyper",
+			data = {
+				chance = {20,"add"},
+				base = {20,"none"}
+			}},
+	}
+	self.repeating_modifiers.stealth = {
+		{
+			id = "conceal_rpt_",
+			icon = "crime_spree_concealment",
+			class = "ModifierLessConcealment",
+			prerequisite = "conceal_2",
+			data = {conceal = {1,"add"}}},
 	}
 end)
 
