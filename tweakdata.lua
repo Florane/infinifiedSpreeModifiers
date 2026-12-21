@@ -36,6 +36,13 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 		data = {}
 	})
 
+	table.insert(self.modifiers.loud,{
+		id = "medic_fire_immunity",
+		icon = "crime_spree_medic_fire_immunity",
+		class = "ModifierMedicFireImmunity",
+		data = {}
+	})
+
 	self.repeating_modifiers.loud = {
 		{
 			id = "medic_heal_rpt_",

@@ -1,5 +1,3 @@
-local debug = true
-
 local old_damage_dot = CopDamage.damage_dot
 function CopDamage:damage_dot(attack_data)
 	if debug then log("damage_dot " .. (attack_data.variant or "")) end
@@ -10,9 +8,10 @@ end
 local old_damage_fire = CopDamage.damage_fire
 function CopDamage:damage_fire(attack_data)
 	if debug then log("damage_fire " .. (attack_data.variant or "")) end
---[[	for k,v in pairs(attack_data.weapon_unit) do
-		log(k .. " " .. tostring(v))
+	--[[for k,v in pairs(attack_data) do
+		log("  " .. k .. " " .. tostring(v))
 	end]]
+	if managers.modifiers:check("CopDamage:damage_fire_invincibility",self._unit:base(),attack_data) then return end
 	return old_damage_fire(self, attack_data)
 end
 

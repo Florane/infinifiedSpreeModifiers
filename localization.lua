@@ -48,6 +48,7 @@ Hooks:Add("LocalizationManagerPostInit","parametrise_modifiers", function(loc)
 		["menu_cs_modifier_cloaker_tear_gas_double_total"] = "(Total: +$damage_track;% damage, +$duration_track;% duration)",
 		["menu_cs_modifier_cloaker_dodge"] = "Cloakers have a $chance;% chance to dodge bullets",
 		["menu_cs_modifier_cloaker_dodge_total"] = "(Total: $value;%)",
+		["menu_cs_modifier_medic_fire_immunity"] = "Medics are immune to fire"
 	})
 end)
 
