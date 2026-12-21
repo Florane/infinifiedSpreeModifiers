@@ -112,7 +112,7 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 				duration_track = {20,"add"}
 			}},
 		{
-			id = "cloaker_dodge",
+			id = "cloaker_dodge_",
 			icon = "crime_spree_cloaker_dodge",
 			class = "ModifierCloakerDodge",
 			stacking = "hyper",
