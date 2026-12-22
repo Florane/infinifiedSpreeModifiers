@@ -100,7 +100,7 @@ Hooks:PostHook(CrimeSpreeTweakData,"init_modifiers","init_more_modifiers",functi
 			data = {inc = {1,"add"}}},
 		{
 			id = "cloaker_tear_gas_rpt_",
-			icon = "crime_spree_cloaker_tear_gas",
+			icon = "crime_spree_cloaker_tear_gas_double",
 			class = "ModifierCloakerTearGas",
 			desc = "menu_cs_modifier_cloaker_tear_gas_double",
 			total_desc = "menu_cs_modifier_cloaker_tear_gas_double_total",
