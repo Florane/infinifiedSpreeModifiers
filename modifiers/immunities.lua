@@ -5,6 +5,13 @@ function CopDamage:damage_dot(attack_data)
 	return old_damage_dot(self, attack_data)
 end
 
+local old_damage_bullet = CopDamage.damage_bullet
+function CopDamage:damage_bullet(attack_data)
+	if debug then log("damage_bullet " .. (attack_data.variant or "")) end
+	if managers.modifiers:check("CopDamage:damage_bullet_invincibility",self._unit:base(),attack_data) then return end
+	return old_damage_bullet(self, attack_data)
+end
+
 local old_damage_fire = CopDamage.damage_fire
 function CopDamage:damage_fire(attack_data)
 	if debug then log("damage_fire " .. (attack_data.variant or "")) end
@@ -12,14 +19,8 @@ function CopDamage:damage_fire(attack_data)
 		log("  " .. k .. " " .. tostring(v))
 	end]]
 	if managers.modifiers:check("CopDamage:damage_fire_invincibility",self._unit:base(),attack_data) then return end
+	if managers.modifiers:check("CopDamage:damage_fire_convert_to_bullet",self._unit:base(),attack_data) then return old_damage_bullet(self, attack_data) end
 	return old_damage_fire(self, attack_data)
-end
-
-local old_damage_bullet = CopDamage.damage_bullet
-function CopDamage:damage_bullet(attack_data)
-	if debug then log("damage_bullet " .. (attack_data.variant or "")) end
-	if managers.modifiers:check("CopDamage:damage_bullet_invincibility",self._unit:base(),attack_data) then return end
-	return old_damage_bullet(self, attack_data)
 end
 
 local old_damage_simple = CopDamage.damage_simple
