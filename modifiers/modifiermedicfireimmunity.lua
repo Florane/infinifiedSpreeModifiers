@@ -17,6 +17,7 @@ function ModifierMedicFireImmunity:check(id, base, attack_data)
 		if id == "CopDamage:damage_fire_convert_to_bullet" and (base._name_id == "flamethrower_mk2" or base._name_id == "system") then return false end
 	elseif id == "CopDamage:damage_dot_invincibility" then
 		if not base or not base.has_tag or not base:has_tag("medic") then return false end
+		if not attack_data or not attack_data.variant or attack_data.variant ~= "fire" then return false end
 	else
 		return false
 	end
