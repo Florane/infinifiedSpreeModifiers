@@ -11,7 +11,7 @@ function ModifierCloakerDodge:get_dodge_chance()
 end
 
 function ModifierCloakerDodge:check(id, base, attack_data)
-	if id ~= "CopDamage:damage_bullet_invincibility" then return false end
+	if id ~= "CopDamage:damage_bullet_invincibility" and id ~= "CopDamage:damage_fire_invincibility" then return false end
 	if not base then return false end
 	if not base.has_tag then return false end
 	if not base:has_tag("spooc") then return false end
